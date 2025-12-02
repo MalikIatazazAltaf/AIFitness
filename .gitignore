@@ -1,0 +1,61 @@
+# Bytecode files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+*.venv/
+ENV/
+
+# Environment variable files
+.env
+*.env
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS specific files
+.DS_Store
+
+# Log files and temporary files
+*.log
+*.pot
+*.mo
+*.swp
+*.bak
+*.tmp
+
+# Dependency lock files
+Pipfile.lock
+poetry.lock
+requirements.txt.bak
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Coverage reports
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+
+# pytest cache
+.cache/
+
+# Docker-related files
+docker-compose.override.yml
+
+# Generated folders (like when using tools like Gradio)
+.gradio/
+Include/
+Lib/
+Scripts/
+share/
+
+# System-specific files (optional for Windows)
+Thumbs.db
+desktop.ini

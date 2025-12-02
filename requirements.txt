@@ -1,0 +1,9 @@
+gradio==5.9.1
+numpy==1.26.4
+openai==1.57.3
+pymongo==4.10.1
+requests==2.32.3
+pyttsx3==2.98
+SpeechRecognition==3.13.0
+python-dotenv==1.0.1
+pydub==0.25.1
